@@ -29,4 +29,4 @@
 
 ---
 
-[aqbdegozai のプラグイン一覧](https://github.com/aqbdegozai?tab=repositories)
+[aqbdegozai のプラグイン一覧](https://github.com/aqbdegozai/COM3D2_5_StudioAssist/blob/main/PLUGINS.md)
